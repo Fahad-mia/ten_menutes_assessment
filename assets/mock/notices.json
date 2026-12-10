@@ -1,0 +1,125 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার সময়সূচি প্রকাশিত হয়েছে",
+      "body_en": "The final exam schedule is ready. Please review the dates and arrive 15 minutes before your exam.",
+      "body_bn": "চূড়ান্ত পরীক্ষার সময়সূচি প্রস্তুত। তারিখগুলো দেখে নিন এবং পরীক্ষার ১৫ মিনিট আগে উপস্থিত থাকুন।",
+      "published_at": "19:15:00",
+      "is_read": false,
+      "attachment_url": "https://example.com/exam-routine.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A science revision class will take place tomorrow at 7 PM. Bring your questions.",
+      "body_bn": "আগামীকাল সন্ধ্যা ৭টায় বিজ্ঞানের পুনরালোচনা ক্লাস হবে। আপনার প্রশ্নগুলো সঙ্গে রাখুন।",
+      "published_at": "19:30:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "বেতন পরিশোধের অনুস্মারক",
+      "body_en": "Please complete your monthly fee payment before the end of the week.",
+      "body_bn": "সপ্তাহ শেষ হওয়ার আগে মাসিক বেতন পরিশোধ করুন।",
+      "published_at": "08:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "classes",
+      "title_en": "Assignment due",
+      "title_bn": "অ্যাসাইনমেন্ট জমা দেওয়ার সময়",
+      "body_en": "Submit your Bangla writing assignment before Thursday at 5 PM.",
+      "body_bn": "বৃহস্পতিবার বিকাল ৫টার আগে বাংলা লেখার অ্যাসাইনমেন্ট জমা দিন।",
+      "published_at": "10:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "exams",
+      "title_en": "Practice questions available",
+      "title_bn": "অনুশীলনের প্রশ্ন পাওয়া যাচ্ছে",
+      "body_en": "Practice questions for the upcoming mathematics test are available for revision.",
+      "body_bn": "আসন্ন গণিত পরীক্ষার প্রস্তুতির জন্য অনুশীলনের প্রশ্ন পাওয়া যাচ্ছে।",
+      "published_at": "12:00:00",
+      "is_read": false
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Library hours updated",
+      "title_bn": "গ্রন্থাগারের সময় পরিবর্তন",
+      "body_en": "The school library will remain open until 4 PM on weekdays.",
+      "body_bn": "সাপ্তাহিক কর্মদিবসে স্কুলের গ্রন্থাগার বিকাল ৪টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "14:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Student club meeting",
+      "title_bn": "শিক্ষার্থী ক্লাবের সভা",
+      "body_en": "The student club will meet in room 203 on Wednesday after class.",
+      "body_bn": "বুধবার ক্লাসের পর ২০৩ নম্বর কক্ষে শিক্ষার্থী ক্লাবের সভা হবে।",
+      "published_at": "15:20:00",
+      "is_read": false
+    }
+  ]
+}
